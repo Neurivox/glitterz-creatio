@@ -6,9 +6,9 @@ import type { Occasion, Piece, Review, Step } from './types'
  * Generate them from ./assets with `bash scripts/process-images.sh` (also rewrites gallery.json).
  */
 type Slug = keyof typeof gallery
-const BASE = import.meta.env.BASE_URL
+// Relative on purpose (no leading slash): works on a GitHub Pages sub-path and on a custom domain, in SSR and in the browser.
 const pad = (n: number) => String(n).padStart(2, '0')
-const photo = (slug: Slug, n: number, small = false) => `${BASE}images/${slug}/${slug}-${pad(n)}${small ? '-sm' : ''}.jpg`
+const photo = (slug: Slug, n: number, small = false) => `images/${slug}/${slug}-${pad(n)}${small ? '-sm' : ''}.jpg`
 const all = (slug: Slug) => Array.from({ length: gallery[slug] }, (_, i) => photo(slug, i + 1))
 
 const seg = (id: Slug, name: string, blurb: string, coverIndex = 1): Occasion => ({
