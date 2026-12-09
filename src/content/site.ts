@@ -57,7 +57,7 @@ export const reviews: Review[] = [
 export const site = {
   brand: {
     name: 'Glitterz Creatio',
-    tagline: 'sparkle your memories',
+    tagline: 'Sparkle your memories',
     title: 'Glitterz Creatio | Trousseau Packing, Ring Platters, Wedding Garlands & Resin Art in Bengaluru',
     description:
       'Glitterz Creatio, HSR Layout, Bengaluru: trousseau packing, ring platters, plate decoration, real flowers trousseau packing, event decoration, wedding umbrellas, wedding garlands and resin art. Rated 4.9 by 107 Google reviews.',

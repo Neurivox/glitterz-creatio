@@ -30,7 +30,7 @@ export function Hero() {
       <div className="mx-auto grid w-full max-w-7xl items-center gap-10 px-6 pb-16 pt-28 md:grid-cols-[1.1fr_.9fr] md:pt-24">
         <div>
           <p className="mb-6 text-xs uppercase tracking-[0.45em] text-rose">Trousseau packing &middot; Ring platters &middot; Garlands &middot; Resin art</p>
-          <h1 className="font-display text-[3.6rem] leading-[0.95] sm:text-7xl lg:text-[8rem]">
+          <h1 className="font-display text-[3.6rem] leading-[0.95] sm:text-7xl lg:text-[6.5rem] xl:text-[7rem]">
             <SplitText as="span" onLoad delay={2.1} text="Sparkle your" className="block" />
             <SplitText as="span" onLoad delay={2.35} text="memories" className="text-gold-gradient block italic" />
             <span className="sr-only"> &ndash; Glitterz Creatio, trousseau packing and engagement ring platters in HSR Layout, Bengaluru</span>
