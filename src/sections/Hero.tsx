@@ -27,12 +27,12 @@ export function Hero() {
       <div aria-hidden className="absolute inset-0 -z-10 bg-[radial-gradient(60%_70%_at_75%_40%,rgba(255,255,255,.6),transparent_70%),radial-gradient(40%_50%_at_10%_90%,rgba(209,227,184,.8),transparent_70%)]" />
       <SparkleCanvas />
       <GLLayer />
-      <div className="mx-auto grid w-full max-w-7xl items-center gap-10 px-6 pb-16 pt-28 md:grid-cols-[1.1fr_.9fr] md:pt-24">
+      <div className="mx-auto grid w-full max-w-7xl items-center gap-10 px-6 pb-16 pt-32 md:grid-cols-[1.1fr_.9fr] md:pt-32">
         <div>
           <p className="mb-6 text-xs uppercase tracking-[0.45em] text-rose">Trousseau packing &middot; Ring platters &middot; Garlands &middot; Resin art</p>
           <h1 className="font-display text-[3.6rem] leading-[0.95] sm:text-7xl lg:text-[6.5rem] xl:text-[7rem]">
             <SplitText as="span" onLoad delay={2.1} text="Sparkle your" className="block" />
-            <SplitText as="span" onLoad delay={2.35} text="memories" className="text-gold-gradient block italic" />
+            <SplitText as="span" onLoad delay={2.35} text="memories" className="block" wordClassName="text-gold-gradient italic" />
             <span className="sr-only"> &ndash; Glitterz Creatio, trousseau packing and engagement ring platters in HSR Layout, Bengaluru</span>
           </h1>
           <p className="mt-8 max-w-lg text-lg leading-relaxed text-velvet/75">

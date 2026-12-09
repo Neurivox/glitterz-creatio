@@ -2,10 +2,10 @@ import { useEffect, useRef, type ElementType } from 'react'
 import { gsap } from '../../lib/gsap'
 import { useMotionMode } from '../../hooks/useMotionMode'
 
-interface Props { text: string; as?: ElementType; className?: string; delay?: number; stagger?: number; onLoad?: boolean }
+interface Props { text: string; as?: ElementType; className?: string; delay?: number; stagger?: number; onLoad?: boolean; wordClassName?: string }
 
 /** Word-by-word masked rise. Words stay in the DOM as plain text (SEO + a11y safe). */
-export function SplitText({ text, as: Tag = 'span', className, delay = 0, stagger = 0.07, onLoad = false }: Props) {
+export function SplitText({ text, as: Tag = 'span', className, delay = 0, stagger = 0.07, onLoad = false, wordClassName = '' }: Props) {
   const ref = useRef<HTMLElement>(null)
   const off = useMotionMode() === 'none'
   useEffect(() => {
@@ -22,8 +22,8 @@ export function SplitText({ text, as: Tag = 'span', className, delay = 0, stagge
   return (
     <Tag ref={ref} className={className}>
       {text.split(' ').map((w, i) => (
-        <span key={i} className="inline-block overflow-hidden pb-[0.12em] align-bottom">
-          <span data-w className="inline-block will-change-transform">
+        <span key={i} className="-mb-[0.2em] inline-block overflow-hidden pb-[0.25em] pr-[0.06em] align-bottom">
+          <span data-w className={`inline-block will-change-transform ${wordClassName}`}>
             {w}&nbsp;
           </span>
         </span>
