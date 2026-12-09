@@ -22,5 +22,5 @@ export function Cursor() {
     return () => { window.removeEventListener('mousemove', move); window.removeEventListener('mouseover', over) }
   }, [full])
   if (!full) return null
-  return <div ref={ring} aria-hidden className="pointer-events-none fixed left-0 top-0 z-[95] -ml-4 -mt-4 h-8 w-8 rounded-full border border-gold mix-blend-difference" />
+  return <div ref={ring} aria-hidden className="pointer-events-none fixed left-0 top-0 z-[95] -ml-4 -mt-4 h-8 w-8 rounded-full border border-rose" />
 }

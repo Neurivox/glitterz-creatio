@@ -4,7 +4,7 @@ export function Preloader() {
     <div aria-hidden className="preloader">
       <div className="text-center">
         <p className="font-display text-5xl text-gold-gradient md:text-7xl">Glitterz Creatio</p>
-        <p className="mt-3 text-xs uppercase tracking-[0.5em] text-gold-soft/80">sparkle your memories</p>
+        <p className="mt-3 text-xs uppercase tracking-[0.5em] text-velvet/60">sparkle your memories</p>
       </div>
     </div>
   )

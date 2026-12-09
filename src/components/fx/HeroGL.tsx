@@ -17,7 +17,7 @@ export default function HeroGL() {
     for (let i = 0; i < n * 3; i++) pos[i] = (Math.random() - 0.5) * (i % 3 === 2 ? 14 : 26)
     const geo = new THREE.BufferGeometry()
     geo.setAttribute('position', new THREE.BufferAttribute(pos, 3))
-    const mat = new THREE.PointsMaterial({ color: 0xe8d39a, size: 0.09, transparent: true, opacity: 0.9, blending: THREE.AdditiveBlending, depthWrite: false })
+    const mat = new THREE.PointsMaterial({ color: 0xc9962e, size: 0.09, transparent: true, opacity: 0.9, depthWrite: false })
     const pts = new THREE.Points(geo, mat)
     scene.add(pts)
     const resize = () => {

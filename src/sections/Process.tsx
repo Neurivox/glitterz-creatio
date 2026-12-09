@@ -17,19 +17,19 @@ export function Process() {
     return () => ctx.revert()
   }, [off])
   return (
-    <section id="process" className="bg-velvet px-6 py-28 text-ivory">
+    <section id="process" className="bg-sage px-6 py-28 text-velvet">
       <div className="mx-auto max-w-4xl">
-        <SectionHeading dark eyebrow="How we work" title="From idea to doorstep" />
+        <SectionHeading eyebrow="How we work" title="From idea to doorstep" />
         <ol ref={list} className="relative mt-20 space-y-16 pl-12 md:pl-20">
-          <div aria-hidden className="absolute bottom-0 left-4 top-0 w-px bg-gold/20 md:left-8">
+          <div aria-hidden className="absolute bottom-0 left-4 top-0 w-px bg-velvet/15 md:left-8">
             <div ref={line} className="h-full w-full bg-gold-gradient" />
           </div>
           {site.steps.map((s, i) => (
             <Reveal as="li" key={s.title} className="relative">
-              <span aria-hidden className="absolute -left-[3.15rem] top-2 grid h-7 w-7 place-items-center rounded-full bg-velvet text-gold ring-1 ring-gold md:-left-[4.9rem] md:h-9 md:w-9">&#10022;</span>
+              <span aria-hidden className="absolute -left-[3.15rem] top-2 grid h-7 w-7 place-items-center rounded-full bg-ivory text-gold ring-1 ring-gold md:-left-[4.9rem] md:h-9 md:w-9">&#10022;</span>
               <p className="text-xs uppercase tracking-[0.4em] text-gold">Step {i + 1}</p>
               <h3 className="mt-1 font-display text-4xl md:text-5xl">{s.title}</h3>
-              <p className="mt-3 max-w-lg text-lg text-ivory/70">{s.text}</p>
+              <p className="mt-3 max-w-lg text-lg text-velvet/70">{s.text}</p>
             </Reveal>
           ))}
         </ol>

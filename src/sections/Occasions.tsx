@@ -45,7 +45,7 @@ export function Occasions() {
   }, [pinned])
 
   return (
-    <section id="work" className="bg-blush/40">
+    <section id="work" className="bg-sage/40">
       <div ref={wrap} className={pinned ? 'flex h-screen flex-col justify-center overflow-hidden' : 'py-24'}>
         <div className="mx-auto w-full max-w-7xl px-6 pb-10">
           <SectionHeading eyebrow="Our work" title="Made for your big day" />

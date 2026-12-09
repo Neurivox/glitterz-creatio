@@ -2,8 +2,8 @@ import { site } from '../content/site'
 
 export function Footer() {
   return (
-    <footer className="bg-velvet px-6 pb-10 pt-4 text-center text-ivory/70">
-      <div className="mx-auto max-w-4xl border-t border-gold/20 pt-10">
+    <footer className="bg-sage px-6 pb-10 pt-4 text-center text-velvet/70">
+      <div className="mx-auto max-w-4xl border-t border-velvet/15 pt-10">
         <p className="text-gold-gradient font-display text-4xl">{site.brand.name}</p>
         <p className="mt-2 text-sm italic">{site.brand.tagline}</p>
         <nav aria-label="Footer" className="mt-6 flex justify-center gap-6 text-sm">

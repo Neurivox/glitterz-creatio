@@ -23,30 +23,30 @@ export function Hero() {
   }, [full])
 
   return (
-    <section id="top" className="relative isolate flex min-h-[100svh] items-center overflow-hidden bg-velvet text-ivory">
-      <div aria-hidden className="absolute inset-0 -z-10 bg-[radial-gradient(60%_70%_at_75%_40%,rgba(142,27,46,.55),transparent_70%),radial-gradient(40%_50%_at_10%_90%,rgba(201,162,75,.18),transparent_70%)]" />
+    <section id="top" className="relative isolate flex min-h-[100svh] items-center overflow-hidden bg-[linear-gradient(135deg,#f4c2c2_0%,#f8dcd0_45%,#d1e3b8_100%)] text-velvet">
+      <div aria-hidden className="absolute inset-0 -z-10 bg-[radial-gradient(60%_70%_at_75%_40%,rgba(255,255,255,.6),transparent_70%),radial-gradient(40%_50%_at_10%_90%,rgba(209,227,184,.8),transparent_70%)]" />
       <SparkleCanvas />
       <GLLayer />
       <div className="mx-auto grid w-full max-w-7xl items-center gap-10 px-6 pb-16 pt-28 md:grid-cols-[1.1fr_.9fr] md:pt-24">
         <div>
-          <p className="mb-6 text-xs uppercase tracking-[0.45em] text-gold-soft">Trousseau packing &middot; Ring platters &middot; Garlands &middot; Resin art</p>
+          <p className="mb-6 text-xs uppercase tracking-[0.45em] text-rose">Trousseau packing &middot; Ring platters &middot; Garlands &middot; Resin art</p>
           <h1 className="font-display text-[3.6rem] leading-[0.95] sm:text-7xl lg:text-[8rem]">
             <SplitText as="span" onLoad delay={2.1} text="Sparkle your" className="block" />
             <SplitText as="span" onLoad delay={2.35} text="memories" className="text-gold-gradient block italic" />
             <span className="sr-only"> &ndash; Glitterz Creatio, trousseau packing and engagement ring platters in HSR Layout, Bengaluru</span>
           </h1>
-          <p className="mt-8 max-w-lg text-lg leading-relaxed text-ivory/75">
+          <p className="mt-8 max-w-lg text-lg leading-relaxed text-velvet/75">
             Handcrafted ring platters, trousseau packing, wedding garlands, umbrellas and resin art from our Bengaluru studio, made so beautiful that guests stop to take photos.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <Button href={waLink()} external>Book your date</Button>
             <Button href="#work" variant="ghost">See our work</Button>
           </div>
-          <p className="mt-8 text-sm text-gold-soft">&#9733; 4.9 on Google &middot; 107 reviews &middot; 17K+ on Instagram</p>
+          <p className="mt-8 text-sm text-rose">&#9733; 4.9 on Google &middot; 107 reviews &middot; 17K+ on Instagram</p>
         </div>
         <div ref={frame} className="relative mx-auto w-full max-w-md">
           <div aria-hidden className="absolute -inset-6 rounded-t-full border border-gold/40" />
-          <div className="relative aspect-[4/5] overflow-hidden rounded-t-full shadow-[0_40px_120px_-20px_rgba(0,0,0,.8)] [animation:float_7s_ease-in-out_infinite]">
+          <div className="relative aspect-[4/5] overflow-hidden rounded-t-full shadow-[0_40px_120px_-20px_rgba(142,27,46,.35)] [animation:float_7s_ease-in-out_infinite]">
             <SafeImage src={site.hero.image} alt={site.hero.alt} eager width={900} height={1125} className="h-full w-full" sizes="(min-width:768px) 28rem, 90vw" />
             <div aria-hidden className="sweep absolute inset-0 after:[animation:sweepauto_5s_ease-in-out_infinite_3s]" />
           </div>

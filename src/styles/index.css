@@ -1,12 +1,13 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-ivory: #fbf6ee;
-  --color-blush: #f3d9d6;
-  --color-gold: #c9a24b;
-  --color-gold-soft: #e8d39a;
+  --color-ivory: #fffaf7;
+  --color-blush: #f4c2c2;
+  --color-sage: #d1e3b8;
+  --color-gold: #b8862b;
+  --color-gold-soft: #d9b45a;
   --color-rose: #8e1b2e;
-  --color-velvet: #1a0b10;
+  --color-velvet: #2b1a1f;
   --font-display: 'Cormorant Garamond', Georgia, serif;
   --font-body: 'DM Sans', system-ui, sans-serif;
 }
@@ -18,7 +19,7 @@ body { background: var(--color-ivory); color: var(--color-velvet); font-family: 
 h1, h2, h3, .font-display { font-family: var(--font-display); }
 
 .text-gold-gradient {
-  background: linear-gradient(100deg, #c9a24b 0%, #f6e7b4 45%, #c9a24b 70%, #e8d39a 100%);
+  background: linear-gradient(100deg, #9a6f1c 0%, #e0bb62 45%, #9a6f1c 70%, #c9a24b 100%);
   background-size: 200% auto;
   -webkit-background-clip: text; background-clip: text; color: transparent;
   animation: shimmer 6s linear infinite;
@@ -39,7 +40,7 @@ h1, h2, h3, .font-display { font-family: var(--font-display); }
 }
 
 @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
-.preloader { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: var(--color-velvet); animation: curtain .9s cubic-bezier(.77,0,.18,1) 1.7s forwards; }
+.preloader { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: var(--color-blush); animation: curtain .9s cubic-bezier(.77,0,.18,1) 1.7s forwards; }
 @keyframes curtain { to { transform: translateY(-100%); visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) { .preloader { display: none; } }
 @media (hover: hover) and (pointer: fine) { body { cursor: none; } a, button { cursor: none; } }
