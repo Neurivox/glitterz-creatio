@@ -29,14 +29,14 @@ export function Hero() {
       <GLLayer />
       <div className="mx-auto grid w-full max-w-7xl items-center gap-10 px-6 pb-16 pt-28 md:grid-cols-[1.1fr_.9fr] md:pt-24">
         <div>
-          <p className="mb-6 text-xs uppercase tracking-[0.45em] text-gold-soft">Trousseau packing &middot; Engagement platters &middot; Hampers</p>
+          <p className="mb-6 text-xs uppercase tracking-[0.45em] text-gold-soft">Trousseau packing &middot; Ring platters &middot; Garlands &middot; Resin art</p>
           <h1 className="font-display text-[3.6rem] leading-[0.95] sm:text-7xl lg:text-[8rem]">
             <SplitText as="span" onLoad delay={2.1} text="Sparkle your" className="block" />
             <SplitText as="span" onLoad delay={2.35} text="memories" className="text-gold-gradient block italic" />
             <span className="sr-only"> &ndash; Glitterz Creatio, trousseau packing and engagement ring platters in HSR Layout, Bengaluru</span>
           </h1>
           <p className="mt-8 max-w-lg text-lg leading-relaxed text-ivory/75">
-            Handcrafted ring platters, trousseau trays, malas and hampers from our Bengaluru studio, made so beautiful that guests stop to take photos.
+            Handcrafted ring platters, trousseau packing, wedding garlands, umbrellas and resin art from our Bengaluru studio, made so beautiful that guests stop to take photos.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <Button href={waLink()} external>Book your date</Button>

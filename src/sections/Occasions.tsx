@@ -12,7 +12,7 @@ function Card({ o, onOpen }: { o: Occasion; onOpen: () => void }) {
   const has = o.photos.length > 0
   const inner = (
     <>
-      <SafeImage src={o.cover} alt={`${o.name} packing and décor by Glitterz Creatio${o.placeholder ? ' (placeholder)' : ''}`} width={800} height={1000} className="sweep absolute inset-0 h-full w-full transition-transform duration-[1200ms] group-hover:scale-110" sizes="(min-width:768px) 34vw, 78vw" />
+      <SafeImage src={o.cover} alt={`${o.name} by Glitterz Creatio, Bengaluru${o.placeholder ? ' (placeholder)' : ''}`} width={800} height={1000} className="sweep absolute inset-0 h-full w-full transition-transform duration-[1200ms] group-hover:scale-110" sizes="(min-width:768px) 34vw, 78vw" />
       <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-velvet/85 via-velvet/10 to-transparent" />
       <div className="absolute inset-x-0 bottom-0 p-6 text-left text-ivory">
         <h3 className="font-display text-4xl">{o.name}</h3>
@@ -48,7 +48,7 @@ export function Occasions() {
     <section id="work" className="bg-blush/40">
       <div ref={wrap} className={pinned ? 'flex h-screen flex-col justify-center overflow-hidden' : 'py-24'}>
         <div className="mx-auto w-full max-w-7xl px-6 pb-10">
-          <SectionHeading eyebrow="Our work, by occasion" title="Made for your big day" />
+          <SectionHeading eyebrow="Our work" title="Made for your big day" />
         </div>
         <div className={pinned ? 'pl-6 md:pl-12' : 'overflow-x-auto px-6 pb-4 [scrollbar-width:none]'}>
           <div ref={track} className={`flex gap-6 ${pinned ? 'w-max pr-24' : 'snap-x snap-mandatory'}`}>

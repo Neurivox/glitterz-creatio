@@ -11,19 +11,8 @@ export function Cursor() {
     const el = ring.current
     const x = gsap.quickTo(el, 'x', { duration: 0.35, ease: 'power3' })
     const y = gsap.quickTo(el, 'y', { duration: 0.35, ease: 'power3' })
-    let last = 0
-    const move = (e: MouseEvent) => {
-      x(e.clientX); y(e.clientY)
-      const now = performance.now()
-      if (now - last < 55) return
-      last = now
-      const s = document.createElement('span')
-      s.textContent = '✦'
-      s.setAttribute('aria-hidden', 'true')
-      s.style.cssText = `position:fixed;left:${e.clientX}px;top:${e.clientY}px;z-index:95;pointer-events:none;color:#e8d39a;font-size:${8 + Math.random() * 10}px`
-      document.body.appendChild(s)
-      gsap.to(s, { y: 24 + Math.random() * 20, x: (Math.random() - 0.5) * 30, opacity: 0, rotate: 90, duration: 0.9, ease: 'power1.out', onComplete: () => s.remove() })
-    }
+    // Sparkle trail now comes from GlobalSparkles; this is only the ring.
+    const move = (e: MouseEvent) => { x(e.clientX); y(e.clientY) }
     const over = (e: MouseEvent) => {
       const hot = (e.target as HTMLElement).closest('a,button,[data-hot]')
       gsap.to(el, { scale: hot ? 1.8 : 1, duration: 0.3 })

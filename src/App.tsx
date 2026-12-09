@@ -1,3 +1,4 @@
+import { GlobalSparkles } from './components/fx/GlobalSparkles'
 import { SmoothScroll } from './components/motion/SmoothScroll'
 import { Cursor } from './components/ui/Cursor'
 import { FloatingWhatsApp } from './components/ui/FloatingWhatsApp'
@@ -21,6 +22,7 @@ export default function App() {
       <Preloader />
       <SmoothScroll />
       <Grain />
+      <GlobalSparkles />
       <Cursor />
       <Header />
       <main>
