@@ -41,7 +41,7 @@ export function SparkleCanvas({ density = 70 }: { density?: number }) {
           ctx.fillStyle = 'rgba(255,255,255,.8)'
           ctx.beginPath(); ctx.ellipse(0, 0, p.r * 3, p.r * 1.6, 0, 0, 6.28); ctx.fill(); ctx.restore()
         } else {
-          ctx.fillStyle = `rgba(184,134,43,${0.35 + 0.65 * Math.abs(Math.sin(p.tw))})`
+          ctx.fillStyle = `rgba(240,205,120,${0.35 + 0.65 * Math.abs(Math.sin(p.tw))})`
           star(p.x, p.y, p.r * 0.7)
         }
       }

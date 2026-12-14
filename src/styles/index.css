@@ -24,6 +24,8 @@ h1, h2, h3, .font-display { font-family: var(--font-display); }
   -webkit-background-clip: text; background-clip: text; color: transparent;
   animation: shimmer 6s linear infinite;
 }
+.text-shine { background: linear-gradient(100deg, #f3dc9a 0%, #fff6d6 45%, #f3dc9a 70%, #e8c97a 100%); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 6s linear infinite; }
+@keyframes kenburns { from { transform: scale(1.02); } to { transform: scale(1.12); } }
 .bg-gold-gradient { background: linear-gradient(110deg, #b88a2e, #f0dc9c 50%, #c9a24b); }
 @keyframes shimmer { to { background-position: -200% center; } }
 @keyframes marquee { to { transform: translateX(-50%); } }

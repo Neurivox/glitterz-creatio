@@ -27,6 +27,8 @@ export const occasions: Occasion[] = [
   seg('resin-art', 'Resin Art', 'Handmade resin keepsakes in custom colours and finishes.'),
 ]
 
+const heroSlide = (slug: Slug, n: number, alt: string) => ({ src: photo(slug, n), alt: `${alt} by Glitterz Creatio, Bengaluru` })
+
 const piece = (slug: Slug, title: string, text: string, n = 2): Piece => ({
   id: slug, title, text, image: photo(slug, n), alt: `${title} by Glitterz Creatio, Bengaluru`,
 })
@@ -78,7 +80,14 @@ export const site = {
     { label: 'Instagram followers', value: 17, decimals: 0, suffix: 'K+' },
     { label: 'Creations delivered', value: 1000, decimals: 0, suffix: '+' },
   ],
-  hero: { image: photo('ring-platter', 1), alt: 'Engagement ring platter by Glitterz Creatio, Bengaluru' },
+  /** Full-bleed hero: 3 panels on desktop, only the first on mobile. Each panel crossfades through its photos. */
+  hero: {
+    panels: [
+      [heroSlide('ring-platter', 1, 'Engagement ring platter with peacock feather and flowers'), heroSlide('trousseau-packing', 1, 'Trousseau packing trays with flowers and tulle'), heroSlide('wedding-garland', 1, 'Pearl and kundan wedding garlands')],
+      [heroSlide('event-decoration', 1, 'Fresh flower entrance decoration'), heroSlide('ring-platter', 3, 'Decorated ring platter'), heroSlide('real-flowers-trousseau-packing', 1, 'Real flowers and fruit trousseau tiers')],
+      [heroSlide('wedding-garland', 2, 'Wedding garland'), heroSlide('trousseau-packing', 3, 'Decorated trousseau tray'), heroSlide('event-decoration', 2, 'Floral event decoration')],
+    ],
+  },
   instagramGrid: [
     photo('ring-platter', 3, true), photo('wedding-garland', 4, true), photo('trousseau-packing', 4, true),
     photo('resin-art', 3, true), photo('real-flowers-trousseau-packing', 3, true), photo('plate-decoration', 3, true),
