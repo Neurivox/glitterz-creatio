@@ -1,11 +1,14 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { site } from '../src/content/site'
+import gallery from '../src/content/gallery.json'
 
 describe('content', () => {
-  it('has 8 unique occasions with string photos', () => {
-    expect(site.occasions).toHaveLength(8)
-    expect(new Set(site.occasions.map((o) => o.id)).size).toBe(8)
+  it('has one unique occasion per photo set with string photos', () => {
+    const total = Object.keys(gallery).length
+    expect(total).toBeGreaterThanOrEqual(14)
+    expect(site.occasions).toHaveLength(total)
+    expect(new Set(site.occasions.map((o) => o.id)).size).toBe(total)
     site.occasions.forEach((o) => o.photos.forEach((p) => expect(typeof p).toBe('string')))
   })
   it('uses the correct brand spelling and hides owner name', () => {

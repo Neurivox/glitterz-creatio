@@ -17,7 +17,7 @@ export function Process() {
     return () => ctx.revert()
   }, [off])
   return (
-    <section id="process" className="bg-sage px-6 py-28 text-velvet">
+    <section id="process" className="bg-nude px-6 py-28 text-velvet">
       <div className="mx-auto max-w-4xl">
         <SectionHeading eyebrow="How we work" title="From idea to doorstep" />
         <ol ref={list} className="relative mt-20 space-y-16 pl-12 md:pl-20">

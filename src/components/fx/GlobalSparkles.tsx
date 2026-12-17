@@ -59,7 +59,7 @@ export function GlobalSparkles() {
           continue
         }
         const a = p.ambient ? Math.sin(t * Math.PI) * 0.75 : 1 - t
-        ctx.fillStyle = p.blush ? `rgba(255,255,255,${a})` : `rgba(190,140,40,${a})`
+        ctx.fillStyle = p.blush ? `rgba(255,255,255,${a})` : `rgba(184,116,96,${a})`
         ctx.shadowColor = 'rgba(255,255,255,.95)'; ctx.shadowBlur = p.ambient ? 6 : 10
         star(p.x, p.y, p.r * (p.ambient ? 0.9 : 1 - t * 0.5))
       }

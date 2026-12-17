@@ -1,12 +1,13 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-ivory: #fffaf7;
-  --color-blush: #f4c2c2;
-  --color-sage: #d1e3b8;
-  --color-gold: #b8862b;
-  --color-gold-soft: #d9b45a;
-  --color-rose: #8e1b2e;
+  --color-ivory: #fffaf6;
+  --color-blush: #f2c9c9;
+  --color-nude: #faefe6;
+  --color-dusty: #c4807a;
+  --color-gold: #b07a63;
+  --color-gold-soft: #e6bfa6;
+  --color-rose: #9c4a47;
   --color-velvet: #2b1a1f;
   --font-display: 'Cormorant Garamond', Georgia, serif;
   --font-body: 'DM Sans', system-ui, sans-serif;
@@ -17,16 +18,17 @@ html.lenis, html.lenis body { height: auto; }
 .lenis.lenis-smooth { scroll-behavior: auto !important; }
 body { background: var(--color-ivory); color: var(--color-velvet); font-family: var(--font-body); overflow-x: clip; -webkit-font-smoothing: antialiased; }
 h1, h2, h3, .font-display { font-family: var(--font-display); }
+h2, h3 { text-transform: capitalize; }
 
 .text-gold-gradient {
-  background: linear-gradient(100deg, #9a6f1c 0%, #e0bb62 45%, #9a6f1c 70%, #c9a24b 100%);
+  background: linear-gradient(100deg, #8f5a45 0%, #dba98c 45%, #8f5a45 70%, #c4907a 100%);
   background-size: 200% auto;
   -webkit-background-clip: text; background-clip: text; color: transparent;
   animation: shimmer 6s linear infinite;
 }
-.text-shine { background: linear-gradient(100deg, #f3dc9a 0%, #fff6d6 45%, #f3dc9a 70%, #e8c97a 100%); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 6s linear infinite; }
+.text-shine { background: linear-gradient(100deg, #f1d3bc 0%, #fff3e8 45%, #f1d3bc 70%, #e2b99b 100%); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 6s linear infinite; }
 @keyframes kenburns { from { transform: scale(1.02); } to { transform: scale(1.12); } }
-.bg-gold-gradient { background: linear-gradient(110deg, #b88a2e, #f0dc9c 50%, #c9a24b); }
+.bg-gold-gradient { background: linear-gradient(110deg, #b9856c, #f3d7c4 50%, #c9977e); }
 @keyframes shimmer { to { background-position: -200% center; } }
 @keyframes marquee { to { transform: translateX(-50%); } }
 .sweep { position: relative; overflow: hidden; }

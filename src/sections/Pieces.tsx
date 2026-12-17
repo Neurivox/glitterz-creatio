@@ -14,8 +14,8 @@ export function Pieces() {
         <div className="mt-20 space-y-28">
           {site.pieces.map((p, i) => (
             <article key={p.id} className={`grid items-center gap-10 md:grid-cols-2 md:gap-20 ${i % 2 ? 'md:[&>*:first-child]:order-2' : ''}`}>
-              <Reveal mask className="aspect-[4/5] overflow-hidden rounded-t-[10rem] bg-blush">
-                <Parallax speed={8} className="h-[120%] -mt-[10%]">
+              <Reveal mask className="relative aspect-[4/5] overflow-hidden rounded-[4px] bg-blush">
+                <Parallax speed={8} className="absolute inset-x-0 -top-[10%] h-[120%]">
                   <SafeImage src={p.image} alt={p.alt} width={1100} height={1375} className="h-full w-full" sizes="(min-width:768px) 40vw, 90vw" />
                 </Parallax>
               </Reveal>

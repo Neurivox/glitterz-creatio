@@ -35,7 +35,7 @@ export function HeroSlides({ panels }: { panels: Slide[][] }) {
       {panels.map((p, k) => (
         <Panel key={k} slides={p} offset={k * 1700} className={k === 0 ? '' : 'hidden md:block'} />
       ))}
-      <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,rgba(30,16,21,.92),rgba(30,16,21,.55)_55%,rgba(30,16,21,.5)),linear-gradient(to_right,rgba(30,16,21,.65),rgba(30,16,21,.25)_80%)]" />
+      <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,rgba(30,16,21,.78),rgba(30,16,21,.3)_50%,rgba(30,16,21,.12)),linear-gradient(to_right,rgba(30,16,21,.5),rgba(30,16,21,.1)_75%)]" />
     </div>
   )
 }

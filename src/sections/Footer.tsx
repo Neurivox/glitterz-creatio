@@ -2,7 +2,7 @@ import { site } from '../content/site'
 
 export function Footer() {
   return (
-    <footer className="bg-sage px-6 pb-10 pt-4 text-center text-velvet/70">
+    <footer className="bg-dusty px-6 pb-10 pt-4 text-center text-velvet">
       <div className="mx-auto max-w-4xl border-t border-velvet/15 pt-10">
         <p className="text-gold-gradient font-display text-4xl">{site.brand.name}</p>
         <p className="mt-2 text-sm italic">{site.brand.tagline}</p>

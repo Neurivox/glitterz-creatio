@@ -4,7 +4,7 @@ import { Magnetic } from '../motion/Magnetic'
 interface Props { href: string; variant?: 'gold' | 'ghost' | 'light'; children: ReactNode; external?: boolean; className?: string }
 
 const looks = {
-  gold: 'bg-gold-gradient text-velvet shadow-[0_8px_40px_-8px_rgba(201,162,75,.7)]',
+  gold: 'bg-gold-gradient text-velvet shadow-[0_8px_40px_-8px_rgba(196,128,122,.6)]',
   ghost: 'border border-velvet/40 text-velvet hover:bg-velvet/5',
   light: 'border border-ivory/70 text-ivory backdrop-blur-sm hover:bg-ivory/15',
 }

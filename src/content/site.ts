@@ -16,7 +16,7 @@ const seg = (id: Slug, name: string, blurb: string, coverIndex = 1): Occasion =>
 })
 
 /** The 8 business segments, in display order. */
-export const occasions: Occasion[] = [
+const segments: Occasion[] = [
   seg('trousseau-packing', 'Trousseau Packing', 'Sarees, lehengas and gifts arranged in layered trays, trunks and baskets that look like treasure when opened.'),
   seg('ring-platter', 'Ring Platter', 'Engagement ring platters with names, dates and handmade flowers, made to be photographed.'),
   seg('plate-decoration', 'Plate Decoration', 'Beautifully decorated plates and thalis for ceremonies, rituals and gifting.'),
@@ -25,7 +25,16 @@ export const occasions: Occasion[] = [
   seg('wedding-umbrella', 'Wedding Umbrella', 'Embellished ceremonial umbrellas finished with flowers and gold details.'),
   seg('wedding-garland', 'Wedding Garland', 'Jaimala and milni malas in roses, pearls and fresh blooms.'),
   seg('resin-art', 'Resin Art', 'Handmade resin keepsakes in custom colours and finishes.'),
+  seg('fresh-flower-garland', 'Fresh Flower Garland', 'Garlands of fresh flowers, strung the same day for the sweetest fragrance.'),
+  seg('fresh-flower-bouquet', 'Fresh Flower Bouquet', 'Hand-tied fresh bouquets for brides, gifting and celebrations.'),
+  seg('decorative-coconut', 'Decorative Coconut', 'Auspicious coconuts dressed with ribbons, flowers and gold for pujas and ceremonies.'),
+  seg('baarat-swagat-mala', 'Baarat Swagat Mala', 'Welcome garlands for the baarat, made to make a grand first impression.'),
+  seg('toran-bandanvaar', 'Toran / Bandanvaar', 'Door hangings in flowers and beads to bless the entrance.'),
+  seg('aarti-thali', 'Aarti Thali', 'Beautifully decorated aarti thalis for weddings, pujas and festive welcomes.'),
 ]
+
+/** All segments show; ones without photos yet render as WhatsApp-enquiry cards until photos are added. */
+export const occasions: Occasion[] = segments
 
 const heroSlide = (slug: Slug, n: number, alt: string) => ({ src: photo(slug, n), alt: `${alt} by Glitterz Creatio, Bengaluru` })
 
@@ -62,13 +71,13 @@ export const site = {
     tagline: 'Sparkle your memories',
     title: 'Glitterz Creatio | Trousseau Packing, Ring Platters, Wedding Garlands & Resin Art in Bengaluru',
     description:
-      'Glitterz Creatio, HSR Layout, Bengaluru: trousseau packing, ring platters, plate decoration, real flowers trousseau packing, event decoration, wedding umbrellas, wedding garlands and resin art. Rated 4.9 by 107 Google reviews.',
+      'Glitterz Creatio, HSR Layout, Bengaluru: trousseau packing, ring platters, plate decoration, real flowers trousseau packing, event decoration, wedding umbrellas, wedding garlands and resin art, fresh flower garlands and bouquets, decorative coconuts, baarat swagat malas, torans and aarti thalis. Rated 4.9 by 107 Google reviews.',
   },
   contact: {
     phone: '+91 99020 11137',
     whatsapp: '919902011137',
-    address: 'Flat No 424, Mahaveer Season Apartment, 24th Main Rd, ITI Layout, Sector 2, HSR Layout, Bengaluru 560102',
-    street: 'Flat No 424, Mahaveer Season Apartment, 24th Main Rd, ITI Layout, Sector 2',
+    address: '424, Mahaveer Season, 24th Main Rd, ITI Layout, Sector 2, HSR Layout, Bengaluru 560102',
+    street: '424, Mahaveer Season, 24th Main Rd, ITI Layout, Sector 2',
     locality: 'HSR Layout, Bengaluru',
     postalCode: '560102',
     hours: 'Open until 7:30 PM',

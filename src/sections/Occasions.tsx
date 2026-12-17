@@ -3,6 +3,7 @@ import { AnimatePresence } from 'framer-motion'
 import { site } from '../content/site'
 import type { Occasion } from '../content/types'
 import { gsap } from '../lib/gsap'
+import { waLink } from '../lib/whatsapp'
 import { useMotionMode } from '../hooks/useMotionMode'
 import { SectionHeading } from '../components/ui/SectionHeading'
 import { SafeImage } from '../components/ui/SafeImage'
@@ -12,20 +13,26 @@ function Card({ o, onOpen }: { o: Occasion; onOpen: () => void }) {
   const has = o.photos.length > 0
   const inner = (
     <>
-      <SafeImage src={o.cover} alt={`${o.name} by Glitterz Creatio, Bengaluru${o.placeholder ? ' (placeholder)' : ''}`} width={800} height={1000} className="sweep absolute inset-0 h-full w-full transition-transform duration-[1200ms] group-hover:scale-110" sizes="(min-width:768px) 34vw, 78vw" />
-      <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-velvet/85 via-velvet/10 to-transparent" />
+      {has ? (
+        <SafeImage src={o.cover} alt={`${o.name} by Glitterz Creatio, Bengaluru`} width={800} height={1000} className="sweep absolute inset-0 h-full w-full transition-transform duration-[1200ms] group-hover:scale-110" sizes="(min-width:768px) 34vw, 78vw" />
+      ) : (
+        <div aria-hidden className="absolute inset-0 bg-[radial-gradient(70%_60%_at_50%_30%,rgba(255,255,255,.7),transparent_70%),linear-gradient(160deg,#f2c9c9,#e9b9ae_55%,#c4807a)]">
+          <span className="absolute left-1/2 top-[34%] -translate-x-1/2 text-7xl text-gold/70">&#10022;</span>
+        </div>
+      )}
+      <div aria-hidden className={`absolute inset-0 bg-gradient-to-t ${has ? 'from-velvet/85 via-velvet/10' : 'from-velvet/70 via-transparent'} to-transparent`} />
       <div className="absolute inset-x-0 bottom-0 p-6 text-left text-ivory">
         <h3 className="font-display text-4xl">{o.name}</h3>
         <p className="mt-2 text-sm text-ivory/80">{o.blurb}</p>
-        {has && <p className="mt-3 text-xs uppercase tracking-[0.3em] text-gold-soft">View {o.photos.length} photos &rarr;</p>}
+        <p className="mt-3 text-xs uppercase tracking-[0.3em] text-gold-soft">{has ? `View ${o.photos.length} photos →` : 'Enquire on WhatsApp →'}</p>
       </div>
     </>
   )
-  const cls = 'group relative block h-[62vh] w-[78vw] shrink-0 snap-center overflow-hidden rounded-t-[8rem] bg-blush md:h-[68vh] md:w-[30vw]'
+  const cls = 'group relative block h-[62vh] w-[78vw] shrink-0 snap-center overflow-hidden rounded-[4px] bg-blush md:h-[68vh] md:w-[30vw]'
   return has ? (
     <button data-hot onClick={onOpen} className={cls} aria-label={`Open ${o.name} gallery`}>{inner}</button>
   ) : (
-    <div className={cls}>{inner}</div>
+    <a data-hot href={waLink(o.name)} target="_blank" rel="noopener noreferrer" className={cls} aria-label={`Enquire about ${o.name} on WhatsApp`}>{inner}</a>
   )
 }
 
@@ -45,7 +52,7 @@ export function Occasions() {
   }, [pinned])
 
   return (
-    <section id="work" className="bg-sage/40">
+    <section id="work" className="bg-nude">
       <div ref={wrap} className={pinned ? 'flex h-screen flex-col justify-center overflow-hidden' : 'py-24'}>
         <div className="mx-auto w-full max-w-7xl px-6 pb-10">
           <SectionHeading eyebrow="Our work" title="Made for your big day" />
