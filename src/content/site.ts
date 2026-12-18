@@ -20,7 +20,7 @@ const segments: Occasion[] = [
   seg('trousseau-packing', 'Trousseau Packing', 'Sarees, lehengas and gifts arranged in layered trays, trunks and baskets that look like treasure when opened.'),
   seg('ring-platter', 'Ring Platter', 'Engagement ring platters with names, dates and handmade flowers, made to be photographed.'),
   seg('plate-decoration', 'Plate Decoration', 'Beautifully decorated plates and thalis for ceremonies, rituals and gifting.'),
-  seg('real-flowers-trousseau-packing', 'Real Flowers Trousseau Packing', 'Fresh blooms woven into trousseau trays and baskets for a fragrant, natural look.'),
+  seg('real-flowers-trousseau-packing', 'Fresh Flowers Trousseau Packing', 'Fresh blooms woven into trousseau trays and baskets for a fragrant, natural look.'),
   seg('event-decoration', 'Event Decoration', 'Entrances, backdrops and tables styled to match your theme.'),
   seg('wedding-umbrella', 'Wedding Umbrella', 'Embellished ceremonial umbrellas finished with flowers and gold details.'),
   seg('wedding-garland', 'Wedding Garland', 'Jaimala and milni malas in roses, pearls and fresh blooms.'),
@@ -71,7 +71,7 @@ export const site = {
     tagline: 'Sparkle your memories',
     title: 'Glitterz Creatio | Trousseau Packing, Ring Platters, Wedding Garlands & Resin Art in Bengaluru',
     description:
-      'Glitterz Creatio, HSR Layout, Bengaluru: trousseau packing, ring platters, plate decoration, real flowers trousseau packing, event decoration, wedding umbrellas, wedding garlands and resin art, fresh flower garlands and bouquets, decorative coconuts, baarat swagat malas, torans and aarti thalis. Rated 4.9 by 107 Google reviews.',
+      'Glitterz Creatio, HSR Layout, Bengaluru: trousseau packing, ring platters, plate decoration, fresh flowers trousseau packing, event decoration, wedding umbrellas, wedding garlands and resin art, fresh flower garlands and bouquets, decorative coconuts, baarat swagat malas, torans and aarti thalis. Rated 4.9 by 107 Google reviews.',
   },
   contact: {
     phone: '+91 99020 11137',
@@ -93,7 +93,7 @@ export const site = {
   hero: {
     panels: [
       [heroSlide('ring-platter', 1, 'Engagement ring platter with peacock feather and flowers'), heroSlide('trousseau-packing', 1, 'Trousseau packing trays with flowers and tulle'), heroSlide('wedding-garland', 1, 'Pearl and kundan wedding garlands')],
-      [heroSlide('event-decoration', 1, 'Fresh flower entrance decoration'), heroSlide('ring-platter', 3, 'Decorated ring platter'), heroSlide('real-flowers-trousseau-packing', 1, 'Real flowers and fruit trousseau tiers')],
+      [heroSlide('event-decoration', 1, 'Fresh flower entrance decoration'), heroSlide('ring-platter', 3, 'Decorated ring platter'), heroSlide('real-flowers-trousseau-packing', 1, 'Fresh flowers and fruit trousseau tiers')],
       [heroSlide('wedding-garland', 2, 'Wedding garland'), heroSlide('trousseau-packing', 3, 'Decorated trousseau tray'), heroSlide('event-decoration', 2, 'Floral event decoration')],
     ],
   },
