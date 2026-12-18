@@ -27,7 +27,7 @@ export function Book() {
         </Reveal>
         <Reveal className="mt-10"><Button href={waLink(pick)} external>{pick ? `Enquire about ${pick}` : 'Chat on WhatsApp'}</Button></Reveal>
         <address className="mt-16 grid gap-8 text-left not-italic md:grid-cols-3">
-          <div><p className="text-xs uppercase tracking-[0.3em] text-gold">Call</p><a href="tel:+919902011137" className="mt-2 block font-display text-2xl">{c.phone}</a><p className="mt-1 text-sm text-velvet/60">{c.hours}</p></div>
+          <div><p className="text-xs uppercase tracking-[0.3em] text-gold">Call</p><a href="tel:+919902011137" className="mt-2 block font-display text-2xl">{c.phone}</a><p className="mt-1 text-sm text-velvet/60">{c.hours}</p><a href={site.instagram.url} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block border-b border-rose text-sm text-rose">Instagram {site.instagram.handle} &rarr;</a></div>
           <div className="md:col-span-2"><p className="text-xs uppercase tracking-[0.3em] text-gold">Studio</p><p className="mt-2 text-velvet/85">{c.address}</p><a href={maps} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block border-b border-rose text-sm text-rose">Open in Google Maps &rarr;</a></div>
         </address>
       </div>
